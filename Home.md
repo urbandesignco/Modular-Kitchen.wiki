@@ -96,13 +96,13 @@ A tool is only useful if you know how to make the best of it. Here’s how you c
 Let’s say you have a medium-sized L-shaped kitchen. You enter the details into the modular kitchen cost calculator:
 Layout: L-shaped
 
-****Material**: Laminate (mid-range)**
+***Material**: Laminate (mid-range)*
 
-****Countertop**: Granite**
+***Countertop**: Granite*
 
-****Accessories**: Basic drawers and cabinets**
+***Accessories**: Basic drawers and cabinets*
 
-****Appliances**: Chimney and stove**
+***Appliances**: Chimney and stove*
 
 The calculator gives you an estimate of ₹2.5 lakhs. Now, you know what to expect. If you want to add an oven and dishwasher, the calculator updates the price to ₹3.2 lakhs. This way, you see in real time how every choice affects your budget.
 
