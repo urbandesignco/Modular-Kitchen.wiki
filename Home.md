@@ -2,6 +2,8 @@ Designing a kitchen is an exciting step in turning a house into a dream home. A 
 
 This is where a modular kitchen cost calculator becomes the perfect tool to help you. Instead of guessing or worrying about hidden charges later, you can have a clear picture of how much money you need to set aside for your dream kitchen. In this article, we will explore how this simple tool can help you plan better, save money, and avoid stress while making your dream kitchen a reality.
 
+![modular kitchen manufacturers in Gurgaon](https://github.com/user-attachments/assets/1b65f971-7c8f-492d-b62f-4f9e2706db21)
+
 ## What is a Modular Kitchen Cost Calculator?
 
 A **[modular kitchen cost calculator](https://urbandesignco.in/modular-kitchen-cost-calculator)** is an online or digital tool that helps you estimate the overall budget for your modular kitchen. Think of it as a smart calculator designed specifically for kitchens. Instead of doing random math or asking different people for different price quotes, this tool allows you to input details like:
