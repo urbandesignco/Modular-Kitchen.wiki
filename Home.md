@@ -33,8 +33,6 @@ And the best way to do this? By using a modular kitchen cost calculator.
 
 ## How a Modular Kitchen Cost Calculator Works
 
-![L-Shaped Kitchen](https://github.com/user-attachments/assets/3025e665-cedc-4b9c-9e2c-c5dbcc60f3c1)
-
 **Let’s break it down step by step:**
 
 **1. Input Your Kitchen Size** - First, you need to enter whether your kitchen is small, medium, or large. Bigger kitchens usually require more cabinets, shelves, and worktops, which increases the cost.
@@ -96,7 +94,7 @@ A tool is only useful if you know how to make the best of it. Here’s how you c
 Let’s say you have a medium-sized **[L-shaped kitchen](https://urbandesignco.in/l-shaped-modular-kitchen-designs)**. You enter the details into the modular kitchen cost calculator:
 Layout: L-shaped
 
-<img width="2100" height="1600" alt="L-shaped kitchen" src="https://github.com/user-attachments/assets/935ae6d2-7bfb-40ee-98d2-f3cdd2a4649c" />
+![L-Shaped Kitchen](https://github.com/user-attachments/assets/3025e665-cedc-4b9c-9e2c-c5dbcc60f3c1)
 
 ***Material**: Laminate (mid-range)*
 
