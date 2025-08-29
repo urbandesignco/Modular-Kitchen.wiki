@@ -41,9 +41,7 @@ And the best way to do this? By using a modular kitchen cost calculator.
 
 **3. Select Materials** - Materials like wood, laminate, acrylic, or steel come with different price tags. The calculator adjusts the cost based on what you pick.
 
-
 **4. Add Accessories and Appliances** - Items like pull-out drawers, corner units, chimneys, and ovens can add to the price. The calculator factors in all these details.
-
 
 **5. View Your Estimate** - After adding all your choices, the calculator shows you an estimated cost. This helps you decide whether you want to go for all the features or cut down a few to fit within your budget.
 
