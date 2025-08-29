@@ -93,7 +93,7 @@ A tool is only useful if you know how to make the best of it. Here’s how you c
 
 ## Real-Life Example
 
-Let’s say you have a medium-sized [L-shaped kitchen](https://urbandesignco.in/l-shaped-modular-kitchen-designs). You enter the details into the modular kitchen cost calculator:
+Let’s say you have a medium-sized **[L-shaped kitchen](https://urbandesignco.in/l-shaped-modular-kitchen-designs)**. You enter the details into the modular kitchen cost calculator:
 Layout: L-shaped
 
 ***Material**: Laminate (mid-range)*
