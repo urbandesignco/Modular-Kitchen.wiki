@@ -1,9 +1,10 @@
 Designing a kitchen is an exciting step in turning a house into a dream home. A kitchen is no longer just a space for cooking, it is the heart of the home where meals are prepared, family members gather, and memories are made. When it comes to planning a modern home, the idea of a modular kitchen is one of the most popular choices today. But before jumping into designs, colours, and styles, one important question comes up, how much will it cost?
+
 This is where a modular kitchen cost calculator becomes the perfect tool to help you. Instead of guessing or worrying about hidden charges later, you can have a clear picture of how much money you need to set aside for your dream kitchen. In this article, we will explore how this simple tool can help you plan better, save money, and avoid stress while making your dream kitchen a reality.
 
 ## What is a Modular Kitchen Cost Calculator?
 
-A modular kitchen cost calculator is an online or digital tool that helps you estimate the overall budget for your modular kitchen. Think of it as a smart calculator designed specifically for kitchens. Instead of doing random math or asking different people for different price quotes, this tool allows you to input details like:
+A **[modular kitchen cost calculator](https://urbandesignco.in/modular-kitchen-cost-calculator)** is an online or digital tool that helps you estimate the overall budget for your modular kitchen. Think of it as a smart calculator designed specifically for kitchens. Instead of doing random math or asking different people for different price quotes, this tool allows you to input details like:
 
 * Size of your kitchen (small, medium, or large)
 * Shape of your kitchen (L-shape, U-shape, straight, or island)
@@ -149,7 +150,7 @@ Designing a kitchen is a mix of creativity, planning, and financial discipline. 
 
 * Build your dream kitchen with confidence
 
-So, before you begin your modular kitchen journey, take some time to use this smart calculator. It will make your planning process simple, practical, and enjoyable. And when your family finally gathers in your new kitchen, you’ll be glad you planned it the right way, both in design and in budget.
+So, before you begin your **[modular kitchen](https://urbandesignco.in/)** journey, take some time to use this smart calculator. It will make your planning process simple, practical, and enjoyable. And when your family finally gathers in your new kitchen, you’ll be glad you planned it the right way, both in design and in budget.
 
 ### FAQ
 
